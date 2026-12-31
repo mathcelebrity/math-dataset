@@ -7,13 +7,13 @@ Statistics, methods and research about the math problems sent to [MathCelebrity]
 ## The numbers
 
 <!-- numbers -->
-**Data as of 2026-12-31T16:36:47Z** · updated every night
+**Data as of 2026-12-31T16:55:01Z** · updated every night
 
 | Measure | Value | How it is measured |
 |---|---|---|
-| Saved records | 92,521,980 | Exact count. The records include automated requests, such as search engines. |
+| Saved records | 92,522,549 | Exact count. The records include automated requests, such as search engines. |
 | Added in 7, 30 and 90 days | 465,490 · 1,673,252 · 5,885,634 | Full days, UTC |
-| Different problems | 9,956,370 | Exact count. Capital letters and spaces are ignored |
+| Different problems | 9,956,389 | Exact count. Capital letters and spaces are ignored |
 | Repeated records | 89.2% | Records whose problem was already saved |
 | Records with a known calculator | 30.9% | 735 calculators. Doubtful old labels left out |
 | Records with a known PatternIQ™ pattern | 4.3% | Most searches have saved one only since December 2026 |
