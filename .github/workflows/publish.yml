@@ -1,0 +1,23 @@
+name: Charts and tables
+# Runs when our server uploads new totals. It has no schedule and no access to a database.
+on:
+  push:
+    paths: ['data/latest/aggregate.json', 'scripts/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publish
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s tests
+      - run: python3 scripts/validate.py data/latest/aggregate.json
+      - run: python3 scripts/render.py
+      - run: |
+          git config user.name "MathCelebrity"
+          git config user.email "mathcelebrity@users.noreply.github.com"
+          git add charts data/latest README.md
+          git diff --cached --quiet || { git commit -q -m "Charts and tables"; git push; }

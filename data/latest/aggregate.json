@@ -1,0 +1,617 @@
+{
+ "schema_version": "1.0",
+ "snapshot_date": "2026-12-31",
+ "data_as_of_utc": "2026-12-31T16:36:47Z",
+ "last_success_utc": "2026-12-31T16:46:31Z",
+ "records": {
+  "total": 92521980,
+  "method": "exact count",
+  "added_7_days": 465490,
+  "added_30_days": 1673252,
+  "added_90_days": 5885634,
+  "note": "The records include automated requests, such as search engines."
+ },
+ "different_problems": {
+  "count": 9956370,
+  "share_different": 0.1076,
+  "share_repeated": 0.8924,
+  "method": "exact count",
+  "normalization_version": "1 (lower case, spaces removed)"
+ },
+ "coverage": {
+  "records_with_calculator": 28576654,
+  "share": 0.3089,
+  "records_with_pattern": 4019749,
+  "pattern_share": 0.0434
+ },
+ "subjects": [
+  {
+   "name": "Pre-Algebra",
+   "records": 6906900
+  },
+  {
+   "name": "Trigonometry",
+   "records": 6449900
+  },
+  {
+   "name": "Basic Math",
+   "records": 5998600
+  },
+  {
+   "name": "Pre-Calculus",
+   "records": 5403100
+  },
+  {
+   "name": "Conversions",
+   "records": 1703900
+  },
+  {
+   "name": "Other Calculations",
+   "records": 1619400
+  },
+  {
+   "name": "Algebra",
+   "records": 202900
+  },
+  {
+   "name": "Discrete Math",
+   "records": 87300
+  },
+  {
+   "name": "Geometry",
+   "records": 62000
+  },
+  {
+   "name": "Statistics",
+   "records": 58200
+  },
+  {
+   "name": "Word Problems",
+   "records": 23800
+  },
+  {
+   "name": "Finance",
+   "records": 16300
+  },
+  {
+   "name": "Miscellaneous",
+   "records": 14300
+  },
+  {
+   "name": "Gaming",
+   "records": 8500
+  },
+  {
+   "name": "Calculus",
+   "records": 5200
+  },
+  {
+   "name": "Linear Algebra",
+   "records": 3700
+  },
+  {
+   "name": "Chemistry",
+   "records": 3400
+  },
+  {
+   "name": "Physics",
+   "records": 3000
+  },
+  {
+   "name": "Set Theory",
+   "records": 1600
+  },
+  {
+   "name": "Health",
+   "records": 1400
+  },
+  {
+   "name": "Economics",
+   "records": 1400
+  },
+  {
+   "name": "Other",
+   "records": 1900
+  }
+ ],
+ "calculators_top": [
+  {
+   "name": "Trig Measurement",
+   "records": 6242700
+  },
+  {
+   "name": "Greatest Common Factor and Least Common Multiple",
+   "records": 4681300
+  },
+  {
+   "name": "Permutations and Combinations",
+   "records": 4037500
+  },
+  {
+   "name": "Equivalent Fractions",
+   "records": 3968700
+  },
+  {
+   "name": "Digit Sum",
+   "records": 2437600
+  },
+  {
+   "name": "Liquid Conversions",
+   "records": 1597000
+  },
+  {
+   "name": "Coin Values",
+   "records": 1435800
+  },
+  {
+   "name": "Number Line Midpoint",
+   "records": 662500
+  },
+  {
+   "name": "Antilog",
+   "records": 514800
+  },
+  {
+   "name": "Input Table",
+   "records": 489300
+  },
+  {
+   "name": "Number Information",
+   "records": 372500
+  },
+  {
+   "name": "Logarithms and Natural Logarithms and Eulers Constant (e)",
+   "records": 287400
+  },
+  {
+   "name": "Complementary and Supplementary Angles",
+   "records": 194200
+  },
+  {
+   "name": "Algebraic Expressions",
+   "records": 169500
+  },
+  {
+   "name": "Base Change Conversions",
+   "records": 163300
+  },
+  {
+   "name": "Other",
+   "records": 1319300
+  }
+ ],
+ "calculators_with_records": 735,
+ "daily": [
+  {
+   "date": "2026-10-02",
+   "records": 70459
+  },
+  {
+   "date": "2026-10-03",
+   "records": 85242
+  },
+  {
+   "date": "2026-10-04",
+   "records": 101341
+  },
+  {
+   "date": "2026-10-05",
+   "records": 157268
+  },
+  {
+   "date": "2026-10-06",
+   "records": 78533
+  },
+  {
+   "date": "2026-10-07",
+   "records": 114994
+  },
+  {
+   "date": "2026-10-08",
+   "records": 53419
+  },
+  {
+   "date": "2026-10-09",
+   "records": 66164
+  },
+  {
+   "date": "2026-10-10",
+   "records": 80122
+  },
+  {
+   "date": "2026-10-11",
+   "records": 100656
+  },
+  {
+   "date": "2026-10-12",
+   "records": 124883
+  },
+  {
+   "date": "2026-10-13",
+   "records": 70937
+  },
+  {
+   "date": "2026-10-14",
+   "records": 109669
+  },
+  {
+   "date": "2026-10-15",
+   "records": 59602
+  },
+  {
+   "date": "2026-10-16",
+   "records": 64355
+  },
+  {
+   "date": "2026-10-17",
+   "records": 79946
+  },
+  {
+   "date": "2026-10-18",
+   "records": 101000
+  },
+  {
+   "date": "2026-10-19",
+   "records": 114063
+  },
+  {
+   "date": "2026-10-20",
+   "records": 56327
+  },
+  {
+   "date": "2026-10-21",
+   "records": 117979
+  },
+  {
+   "date": "2026-10-22",
+   "records": 49939
+  },
+  {
+   "date": "2026-10-23",
+   "records": 59271
+  },
+  {
+   "date": "2026-10-24",
+   "records": 78230
+  },
+  {
+   "date": "2026-10-25",
+   "records": 95858
+  },
+  {
+   "date": "2026-10-26",
+   "records": 131923
+  },
+  {
+   "date": "2026-10-27",
+   "records": 77319
+  },
+  {
+   "date": "2026-10-28",
+   "records": 96948
+  },
+  {
+   "date": "2026-10-29",
+   "records": 51757
+  },
+  {
+   "date": "2026-10-30",
+   "records": 56416
+  },
+  {
+   "date": "2026-10-31",
+   "records": 27118
+  },
+  {
+   "date": "2026-11-01",
+   "records": 32140
+  },
+  {
+   "date": "2026-11-02",
+   "records": 39106
+  },
+  {
+   "date": "2026-11-03",
+   "records": 89977
+  },
+  {
+   "date": "2026-11-04",
+   "records": 251587
+  },
+  {
+   "date": "2026-11-05",
+   "records": 128241
+  },
+  {
+   "date": "2026-11-06",
+   "records": 51355
+  },
+  {
+   "date": "2026-11-07",
+   "records": 31478
+  },
+  {
+   "date": "2026-11-08",
+   "records": 27562
+  },
+  {
+   "date": "2026-11-09",
+   "records": 39517
+  },
+  {
+   "date": "2026-11-10",
+   "records": 65630
+  },
+  {
+   "date": "2026-11-11",
+   "records": 148584
+  },
+  {
+   "date": "2026-11-12",
+   "records": 62123
+  },
+  {
+   "date": "2026-11-13",
+   "records": 41995
+  },
+  {
+   "date": "2026-11-14",
+   "records": 31603
+  },
+  {
+   "date": "2026-11-15",
+   "records": 36048
+  },
+  {
+   "date": "2026-11-16",
+   "records": 32199
+  },
+  {
+   "date": "2026-11-17",
+   "records": 38324
+  },
+  {
+   "date": "2026-11-18",
+   "records": 48171
+  },
+  {
+   "date": "2026-11-19",
+   "records": 47111
+  },
+  {
+   "date": "2026-11-20",
+   "records": 38003
+  },
+  {
+   "date": "2026-11-21",
+   "records": 30721
+  },
+  {
+   "date": "2026-11-22",
+   "records": 30645
+  },
+  {
+   "date": "2026-11-23",
+   "records": 39249
+  },
+  {
+   "date": "2026-11-24",
+   "records": 47818
+  },
+  {
+   "date": "2026-11-25",
+   "records": 57948
+  },
+  {
+   "date": "2026-11-26",
+   "records": 46136
+  },
+  {
+   "date": "2026-11-27",
+   "records": 37787
+  },
+  {
+   "date": "2026-11-28",
+   "records": 34217
+  },
+  {
+   "date": "2026-11-29",
+   "records": 32139
+  },
+  {
+   "date": "2026-11-30",
+   "records": 43230
+  },
+  {
+   "date": "2026-12-01",
+   "records": 55426
+  },
+  {
+   "date": "2026-12-02",
+   "records": 78178
+  },
+  {
+   "date": "2026-12-03",
+   "records": 69049
+  },
+  {
+   "date": "2026-12-04",
+   "records": 45290
+  },
+  {
+   "date": "2026-12-05",
+   "records": 33081
+  },
+  {
+   "date": "2026-12-06",
+   "records": 32193
+  },
+  {
+   "date": "2026-12-07",
+   "records": 41675
+  },
+  {
+   "date": "2026-12-08",
+   "records": 46159
+  },
+  {
+   "date": "2026-12-09",
+   "records": 54020
+  },
+  {
+   "date": "2026-12-10",
+   "records": 58449
+  },
+  {
+   "date": "2026-12-11",
+   "records": 35577
+  },
+  {
+   "date": "2026-12-12",
+   "records": 40328
+  },
+  {
+   "date": "2026-12-13",
+   "records": 45986
+  },
+  {
+   "date": "2026-12-14",
+   "records": 50918
+  },
+  {
+   "date": "2026-12-15",
+   "records": 48012
+  },
+  {
+   "date": "2026-12-16",
+   "records": 72143
+  },
+  {
+   "date": "2026-12-17",
+   "records": 83090
+  },
+  {
+   "date": "2026-12-18",
+   "records": 42589
+  },
+  {
+   "date": "2026-12-19",
+   "records": 40478
+  },
+  {
+   "date": "2026-12-20",
+   "records": 42950
+  },
+  {
+   "date": "2026-12-21",
+   "records": 36403
+  },
+  {
+   "date": "2026-12-22",
+   "records": 74452
+  },
+  {
+   "date": "2026-12-23",
+   "records": 81316
+  },
+  {
+   "date": "2026-12-24",
+   "records": 114393
+  },
+  {
+   "date": "2026-12-25",
+   "records": 76153
+  },
+  {
+   "date": "2026-12-26",
+   "records": 75208
+  },
+  {
+   "date": "2026-12-27",
+   "records": 39982
+  },
+  {
+   "date": "2026-12-28",
+   "records": 51191
+  },
+  {
+   "date": "2026-12-29",
+   "records": 44233
+  },
+  {
+   "date": "2026-12-30",
+   "records": 64330
+  }
+ ],
+ "years": [
+  {
+   "year": "2020",
+   "records": 213100
+  },
+  {
+   "year": "2021",
+   "records": 223200
+  },
+  {
+   "year": "2022",
+   "records": 279900
+  },
+  {
+   "year": "2023",
+   "records": 230400
+  },
+  {
+   "year": "2024",
+   "records": 14639600
+  },
+  {
+   "year": "2025",
+   "records": 40357000
+  },
+  {
+   "year": "2026",
+   "records": 36578700
+  }
+ ],
+ "not_measured": {
+  "solution_steps": {
+   "value": null,
+   "reason": "Steps are worked out when a page opens and are not stored with the record."
+  },
+  "word_or_symbolic": {
+   "value": null,
+   "reason": "The classifier has not been checked yet."
+  },
+  "difficulty": {
+   "value": null,
+   "reason": "No defensible rubric for single problems yet."
+  },
+  "independently_verified_records": {
+   "value": null,
+   "reason": "Verification covers a test list, not the stored records. See verification."
+  }
+ },
+ "verification": {
+  "source_repo": "mathcelebrity/math-verification",
+  "source_commit": "8e3ae1e0b925342679d1791c35c075350535f0c6",
+  "release": "site-2026-12-31-1",
+  "report_as_of_utc": "2026-12-31T12:48:01Z",
+  "planned": 10194,
+  "passed": 10194,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "missing": 0,
+  "answer_checked": 9060,
+  "calculators_answer_checked": 680,
+  "calculators_active": 748,
+  "speed": {
+   "report_as_of_utc": "2026-12-31T12:49:45Z",
+   "cases": 137,
+   "median_us": 22112,
+   "mean_us": 22948,
+   "p95_us": 27018,
+   "definition": "Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone."
+  }
+ }
+}

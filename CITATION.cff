@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these statistics, please cite this repository and the date of the file that you used."
+title: "MathCelebrity Math Dataset: Statistics of a Mathematical Problem Corpus"
+type: dataset
+authors:
+  - name: "MathCelebrity LLC"
+license: CC-BY-4.0
+repository: "https://github.com/mathcelebrity/math-dataset"
+url: "https://www.mathcelebrity.com/"
+abstract: "Nightly aggregate statistics, methods and research plans for the private MathCelebrity problem records. No problem records are included."
+keywords:
+  - mathematics
+  - dataset-statistics
+  - mathematical-problems
