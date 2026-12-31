@@ -1,10 +1,10 @@
 {
  "schema_version": "1.0",
  "snapshot_date": "2026-12-31",
- "data_as_of_utc": "2026-12-31T16:36:47Z",
- "last_success_utc": "2026-12-31T16:46:31Z",
+ "data_as_of_utc": "2026-12-31T16:55:01Z",
+ "last_success_utc": "2026-12-31T17:03:28Z",
  "records": {
-  "total": 92521980,
+  "total": 92522549,
   "method": "exact count",
   "added_7_days": 465490,
   "added_30_days": 1673252,
@@ -12,38 +12,38 @@
   "note": "The records include automated requests, such as search engines."
  },
  "different_problems": {
-  "count": 9956370,
+  "count": 9956389,
   "share_different": 0.1076,
   "share_repeated": 0.8924,
   "method": "exact count",
   "normalization_version": "1 (lower case, spaces removed)"
  },
  "coverage": {
-  "records_with_calculator": 28576654,
+  "records_with_calculator": 28577218,
   "share": 0.3089,
-  "records_with_pattern": 4019749,
+  "records_with_pattern": 4019944,
   "pattern_share": 0.0434
  },
  "subjects": [
   {
    "name": "Pre-Algebra",
-   "records": 6906900
+   "records": 6907000
   },
   {
    "name": "Trigonometry",
-   "records": 6449900
+   "records": 6450000
   },
   {
    "name": "Basic Math",
-   "records": 5998600
+   "records": 5998700
   },
   {
    "name": "Pre-Calculus",
-   "records": 5403100
+   "records": 5403200
   },
   {
    "name": "Conversions",
-   "records": 1703900
+   "records": 1704000
   },
   {
    "name": "Other Calculations",
@@ -117,7 +117,7 @@
  "calculators_top": [
   {
    "name": "Trig Measurement",
-   "records": 6242700
+   "records": 6242800
   },
   {
    "name": "Greatest Common Factor and Least Common Multiple",
@@ -125,7 +125,7 @@
   },
   {
    "name": "Permutations and Combinations",
-   "records": 4037500
+   "records": 4037600
   },
   {
    "name": "Equivalent Fractions",
@@ -137,7 +137,7 @@
   },
   {
    "name": "Liquid Conversions",
-   "records": 1597000
+   "records": 1597100
   },
   {
    "name": "Coin Values",
@@ -177,7 +177,7 @@
   },
   {
    "name": "Other",
-   "records": 1319300
+   "records": 1319500
   }
  ],
  "calculators_with_records": 735,
@@ -570,7 +570,7 @@
   },
   {
    "year": "2026",
-   "records": 36578700
+   "records": 36579200
   }
  ],
  "not_measured": {
