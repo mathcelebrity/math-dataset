@@ -7,22 +7,24 @@ Statistics, methods and research about the math problems sent to [MathCelebrity]
 ## The numbers
 
 <!-- numbers -->
-**Data as of 2026-12-31T16:55:01Z** · updated every night
+**Data as of 2027-01-01T09:00:01Z** · updated every night
 
 | Measure | Value | How it is measured |
 |---|---|---|
-| Saved records | 92,522,549 | Exact count. The records include automated requests, such as search engines. |
-| Added in 7, 30 and 90 days | 465,490 · 1,673,252 · 5,885,634 | Full days, UTC |
-| Different problems | 9,956,389 | Exact count. Capital letters and spaces are ignored |
+| Saved records | 92,578,627 | Exact count. The records include automated requests, such as search engines. |
+| Added in 7, 30 and 90 days | 448,919 · 1,715,648 · 5,912,997 | Full days, UTC |
+| Different problems | 9,958,534 | Exact count. Capital letters and spaces are ignored |
 | Repeated records | 89.2% | Records whose problem was already saved |
 | Records with a known calculator | 30.9% | 735 calculators. Doubtful old labels left out |
-| Records with a known PatternIQ™ pattern | 4.3% | Most searches have saved one only since December 2026 |
-| Regression tests passed | 10,194 of 10,194 | [math-verification](https://github.com/mathcelebrity/math-verification/tree/8e3ae1e0b925342679d1791c35c075350535f0c6), 2026-12-31. This is a test list, not the stored records |
-| Calculator page time, median | 22,112 µs | 137 problems, 2026-12-31. Whole page program, not the mathematics alone |
+| Records with a known PatternIQ™ pattern | 4.4% | Most searches have saved one only since December 2026 |
+| Regression tests passed | 10,199 of 10,199 | [math-verification](https://github.com/mathcelebrity/math-verification/tree/d3d88648d62100a1e62c48fcffe3492017350fee), 2027-01-01. This is a test list, not the stored records |
+| Calculator page time, median | 21,404 µs | 137 problems, 2027-01-01. Whole page program, not the mathematics alone |
 | Solution steps per problem | not measured | Steps are worked out when a page opens and are not stored with the record. |
 | Word problems and symbolic problems | not measured | The classifier has not been checked yet. |
 | Difficulty | not measured | No defensible rubric for single problems yet. |
 | Independently verified records | not measured | Verification covers a test list, not the stored records. See verification. |
+
+![Line: total saved records, one point for each night](charts/growth.svg)
 <!-- /numbers -->
 
 "Not measured" means that we do not have a number we can stand behind. We never put a zero or a guess in its place.
