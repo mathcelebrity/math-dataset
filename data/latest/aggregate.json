@@ -1,89 +1,89 @@
 {
  "schema_version": "1.0",
- "snapshot_date": "2026-12-31",
- "data_as_of_utc": "2026-12-31T16:55:01Z",
- "last_success_utc": "2026-12-31T17:03:28Z",
+ "snapshot_date": "2027-01-01",
+ "data_as_of_utc": "2027-01-01T09:00:01Z",
+ "last_success_utc": "2027-01-01T09:12:13Z",
  "records": {
-  "total": 92522549,
+  "total": 92578627,
   "method": "exact count",
-  "added_7_days": 465490,
-  "added_30_days": 1673252,
-  "added_90_days": 5885634,
+  "added_7_days": 448919,
+  "added_30_days": 1715648,
+  "added_90_days": 5912997,
   "note": "The records include automated requests, such as search engines."
  },
  "different_problems": {
-  "count": 9956389,
+  "count": 9958534,
   "share_different": 0.1076,
   "share_repeated": 0.8924,
   "method": "exact count",
   "normalization_version": "1 (lower case, spaces removed)"
  },
  "coverage": {
-  "records_with_calculator": 28577218,
-  "share": 0.3089,
-  "records_with_pattern": 4019944,
-  "pattern_share": 0.0434
+  "records_with_calculator": 28632924,
+  "share": 0.3093,
+  "records_with_pattern": 4037906,
+  "pattern_share": 0.0436
  },
  "subjects": [
   {
    "name": "Pre-Algebra",
-   "records": 6907000
+   "records": 6914600
   },
   {
    "name": "Trigonometry",
-   "records": 6450000
+   "records": 6458100
   },
   {
    "name": "Basic Math",
-   "records": 5998700
+   "records": 6014600
   },
   {
    "name": "Pre-Calculus",
-   "records": 5403200
+   "records": 5407600
   },
   {
    "name": "Conversions",
-   "records": 1704000
+   "records": 1709600
   },
   {
    "name": "Other Calculations",
-   "records": 1619400
+   "records": 1624100
   },
   {
    "name": "Algebra",
-   "records": 202900
+   "records": 205100
   },
   {
    "name": "Discrete Math",
-   "records": 87300
+   "records": 89100
   },
   {
    "name": "Geometry",
-   "records": 62000
+   "records": 63500
   },
   {
    "name": "Statistics",
-   "records": 58200
+   "records": 60200
   },
   {
    "name": "Word Problems",
-   "records": 23800
+   "records": 24100
   },
   {
    "name": "Finance",
-   "records": 16300
+   "records": 17000
   },
   {
    "name": "Miscellaneous",
-   "records": 14300
+   "records": 14600
   },
   {
    "name": "Gaming",
-   "records": 8500
+   "records": 8700
   },
   {
    "name": "Calculus",
-   "records": 5200
+   "records": 5300
   },
   {
    "name": "Linear Algebra",
@@ -91,11 +91,11 @@
   },
   {
    "name": "Chemistry",
-   "records": 3400
+   "records": 3500
   },
   {
    "name": "Physics",
-   "records": 3000
+   "records": 3100
   },
   {
    "name": "Set Theory",
@@ -111,45 +111,45 @@
   },
   {
    "name": "Other",
-   "records": 1900
+   "records": 2000
   }
  ],
  "calculators_top": [
   {
    "name": "Trig Measurement",
-   "records": 6242800
+   "records": 6250800
   },
   {
    "name": "Greatest Common Factor and Least Common Multiple",
-   "records": 4681300
+   "records": 4695000
   },
   {
    "name": "Permutations and Combinations",
-   "records": 4037600
+   "records": 4041000
   },
   {
    "name": "Equivalent Fractions",
-   "records": 3968700
+   "records": 3969400
   },
   {
    "name": "Digit Sum",
-   "records": 2437600
+   "records": 2439700
   },
   {
    "name": "Liquid Conversions",
-   "records": 1597100
+   "records": 1601500
   },
   {
    "name": "Coin Values",
-   "records": 1435800
+   "records": 1436000
   },
   {
    "name": "Number Line Midpoint",
-   "records": 662500
+   "records": 662600
   },
   {
    "name": "Antilog",
-   "records": 514800
+   "records": 515100
   },
   {
    "name": "Input Table",
@@ -157,11 +157,11 @@
   },
   {
    "name": "Number Information",
-   "records": 372500
+   "records": 372800
   },
   {
    "name": "Logarithms and Natural Logarithms and Eulers Constant (e)",
-   "records": 287400
+   "records": 287600
   },
   {
    "name": "Complementary and Supplementary Angles",
@@ -169,23 +169,19 @@
   },
   {
    "name": "Algebraic Expressions",
-   "records": 169500
+   "records": 169600
   },
   {
    "name": "Base Change Conversions",
-   "records": 163300
+   "records": 167200
   },
   {
    "name": "Other",
-   "records": 1319500
+   "records": 1337800
   }
  ],
  "calculators_with_records": 735,
  "daily": [
-  {
-   "date": "2026-10-02",
-   "records": 70459
-  },
   {
    "date": "2026-10-03",
    "records": 85242
@@ -541,6 +537,10 @@
   {
    "date": "2026-12-30",
    "records": 64330
+  },
+  {
+   "date": "2026-12-31",
+   "records": 97822
   }
  ],
  "years": [
@@ -570,7 +570,11 @@
   },
   {
    "year": "2026",
-   "records": 36579200
+   "records": 36599500
+  },
+  {
+   "year": "2027",
+   "records": 35800
   }
  ],
  "not_measured": {
@@ -593,24 +597,24 @@
  },
  "verification": {
   "source_repo": "mathcelebrity/math-verification",
-  "source_commit": "8e3ae1e0b925342679d1791c35c075350535f0c6",
-  "release": "site-2026-12-31-1",
-  "report_as_of_utc": "2026-12-31T12:48:01Z",
-  "planned": 10194,
-  "passed": 10194,
+  "source_commit": "d3d88648d62100a1e62c48fcffe3492017350fee",
+  "release": "site-2027-01-01-3",
+  "report_as_of_utc": "2027-01-01T07:35:03Z",
+  "planned": 10199,
+  "passed": 10199,
   "failed": 0,
   "errors": 0,
   "skipped": 0,
   "missing": 0,
-  "answer_checked": 9060,
+  "answer_checked": 9065,
   "calculators_answer_checked": 680,
   "calculators_active": 748,
   "speed": {
-   "report_as_of_utc": "2026-12-31T12:49:45Z",
+   "report_as_of_utc": "2027-01-01T07:36:50Z",
    "cases": 137,
-   "median_us": 22112,
-   "mean_us": 22948,
-   "p95_us": 27018,
+   "median_us": 21404,
+   "mean_us": 22437,
+   "p95_us": 24911,
    "definition": "Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone."
   }
  }
