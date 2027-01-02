@@ -1,89 +1,89 @@
 {
  "schema_version": "1.0",
- "snapshot_date": "2027-01-01",
- "data_as_of_utc": "2027-01-01T09:00:01Z",
- "last_success_utc": "2027-01-01T09:12:13Z",
+ "snapshot_date": "2027-01-02",
+ "data_as_of_utc": "2027-01-02T09:00:01Z",
+ "last_success_utc": "2027-01-02T09:12:41Z",
  "records": {
-  "total": 92578627,
+  "total": 92630750,
   "method": "exact count",
-  "added_7_days": 448919,
-  "added_30_days": 1715648,
-  "added_90_days": 5912997,
+  "added_7_days": 440779,
+  "added_30_days": 1705483,
+  "added_90_days": 5895768,
   "note": "The records include automated requests, such as search engines."
  },
  "different_problems": {
-  "count": 9958534,
-  "share_different": 0.1076,
-  "share_repeated": 0.8924,
+  "count": 9960534,
+  "share_different": 0.1075,
+  "share_repeated": 0.8925,
   "method": "exact count",
   "normalization_version": "1 (lower case, spaces removed)"
  },
  "coverage": {
-  "records_with_calculator": 28632924,
-  "share": 0.3093,
-  "records_with_pattern": 4037906,
-  "pattern_share": 0.0436
+  "records_with_calculator": 28684592,
+  "share": 0.3097,
+  "records_with_pattern": 4059596,
+  "pattern_share": 0.0438
  },
  "subjects": [
   {
    "name": "Pre-Algebra",
-   "records": 6914600
+   "records": 6925900
   },
   {
    "name": "Trigonometry",
-   "records": 6458100
+   "records": 6467100
   },
   {
    "name": "Basic Math",
-   "records": 6014600
+   "records": 6021300
   },
   {
    "name": "Pre-Calculus",
-   "records": 5407600
+   "records": 5414500
   },
   {
    "name": "Conversions",
-   "records": 1709600
+   "records": 1714400
   },
   {
    "name": "Other Calculations",
-   "records": 1624100
+   "records": 1627700
   },
   {
    "name": "Algebra",
-   "records": 205100
+   "records": 207800
   },
   {
    "name": "Discrete Math",
-   "records": 89100
+   "records": 90500
   },
   {
    "name": "Geometry",
-   "records": 63500
+   "records": 65600
   },
   {
    "name": "Statistics",
-   "records": 60200
+   "records": 61300
   },
   {
    "name": "Word Problems",
-   "records": 24100
+   "records": 24600
   },
   {
    "name": "Finance",
-   "records": 17000
+   "records": 17500
   },
   {
    "name": "Miscellaneous",
-   "records": 14600
+   "records": 14800
   },
   {
    "name": "Gaming",
-   "records": 8700
+   "records": 8800
   },
   {
    "name": "Calculus",
-   "records": 5300
+   "records": 5500
   },
   {
    "name": "Linear Algebra",
@@ -91,65 +91,65 @@
   },
   {
    "name": "Chemistry",
-   "records": 3500
+   "records": 3600
   },
   {
    "name": "Physics",
-   "records": 3100
+   "records": 3200
   },
   {
    "name": "Set Theory",
-   "records": 1600
-  },
-  {
-   "name": "Health",
-   "records": 1400
+   "records": 1700
   },
   {
    "name": "Economics",
-   "records": 1400
+   "records": 1500
+  },
+  {
+   "name": "Health",
+   "records": 1500
   },
   {
    "name": "Other",
-   "records": 2000
+   "records": 2100
   }
  ],
  "calculators_top": [
   {
    "name": "Trig Measurement",
-   "records": 6250800
+   "records": 6259600
   },
   {
    "name": "Greatest Common Factor and Least Common Multiple",
-   "records": 4695000
+   "records": 4699500
   },
   {
    "name": "Permutations and Combinations",
-   "records": 4041000
+   "records": 4046700
   },
   {
    "name": "Equivalent Fractions",
-   "records": 3969400
+   "records": 3971700
   },
   {
    "name": "Digit Sum",
-   "records": 2439700
+   "records": 2444500
   },
   {
    "name": "Liquid Conversions",
-   "records": 1601500
+   "records": 1605300
   },
   {
    "name": "Coin Values",
-   "records": 1436000
+   "records": 1436300
   },
   {
    "name": "Number Line Midpoint",
-   "records": 662600
+   "records": 662700
   },
   {
    "name": "Antilog",
-   "records": 515100
+   "records": 515200
   },
   {
    "name": "Input Table",
@@ -157,35 +157,31 @@
   },
   {
    "name": "Number Information",
-   "records": 372800
+   "records": 373000
   },
   {
    "name": "Logarithms and Natural Logarithms and Eulers Constant (e)",
-   "records": 287600
+   "records": 288000
   },
   {
    "name": "Complementary and Supplementary Angles",
    "records": 194200
   },
   {
-   "name": "Algebraic Expressions",
-   "records": 169600
+   "name": "Base Change Conversions",
+   "records": 170100
   },
   {
-   "name": "Base Change Conversions",
-   "records": 167200
+   "name": "Algebraic Expressions",
+   "records": 169800
   },
   {
    "name": "Other",
-   "records": 1337800
+   "records": 1355300
   }
  ],
- "calculators_with_records": 735,
+ "calculators_with_records": 736,
  "daily": [
-  {
-   "date": "2026-10-03",
-   "records": 85242
-  },
   {
    "date": "2026-10-04",
    "records": 101341
@@ -541,6 +537,10 @@
   {
    "date": "2026-12-31",
    "records": 97822
+  },
+  {
+   "date": "2027-01-01",
+   "records": 68013
   }
  ],
  "years": [
@@ -574,7 +574,7 @@
   },
   {
    "year": "2027",
-   "records": 35800
+   "records": 87900
   }
  ],
  "not_measured": {
@@ -597,24 +597,24 @@
  },
  "verification": {
   "source_repo": "mathcelebrity/math-verification",
-  "source_commit": "d3d88648d62100a1e62c48fcffe3492017350fee",
-  "release": "site-2027-01-01-3",
-  "report_as_of_utc": "2027-01-01T07:35:03Z",
-  "planned": 10199,
-  "passed": 10199,
+  "source_commit": "8aaecf78f9506a570e30e4864956dc2cd3f6804e",
+  "release": "site-2027-01-01-22",
+  "report_as_of_utc": "2027-01-02T04:36:49Z",
+  "planned": 10252,
+  "passed": 10252,
   "failed": 0,
   "errors": 0,
   "skipped": 0,
   "missing": 0,
-  "answer_checked": 9065,
+  "answer_checked": 9118,
   "calculators_answer_checked": 680,
   "calculators_active": 748,
   "speed": {
-   "report_as_of_utc": "2027-01-01T07:36:50Z",
+   "report_as_of_utc": "2027-01-02T04:38:42Z",
    "cases": 137,
-   "median_us": 21404,
-   "mean_us": 22437,
-   "p95_us": 24911,
+   "median_us": 23428,
+   "mean_us": 24388,
+   "p95_us": 27930,
    "definition": "Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone."
   }
  }
